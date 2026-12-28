@@ -1,4 +1,4 @@
-﻿# HelpdeskBrain — Coding Agent Rules (`AGENTS.md`)
+# HelpdeskBrain — Coding Agent Rules (`AGENTS.md`)
 
 > **Core Mandate:** *The agent writes, you understand.*  
 > If the developer cannot explain a file—its inputs, outputs, dependencies, and failure modes—the task is **not complete**.
@@ -159,3 +159,11 @@ Provide **3 to 5 targeted interview questions with crisp, defensible answers** t
 - Never swallow exceptions silently (`except Exception: pass`). Log or raise explicitly.
 - Never commit secrets, API keys, `.env` files, or large binary model weights.
 - Never proceed to the next sub-task without developer approval.
+
+---
+
+## 5. Automatic Q&A Logging
+
+- Whenever the developer asks a conceptual, architectural, or command-explanation question, automatically append a concise, interview-ready Q&A entry to `Initial_Docs/HelpdeskBrain_QA_Log.md` **without asking for permission first**.
+- Group entries by Phase (e.g., Phase 0 — Setup, Phase 1 — Skeleton & PDF Extraction, etc.).
+- Keep each entry short, accurate, and easy to revise before an interview.
