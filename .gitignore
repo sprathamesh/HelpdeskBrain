@@ -1,0 +1,27 @@
+@"
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Environment & Secrets
+.env
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+
+# Local data / uploads / caches
+data/
+uploads/
+*.pdf
+*.docx
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+"@ | Set-Content -Path .gitignore -Encoding UTF8
