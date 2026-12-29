@@ -74,8 +74,8 @@ flowchart LR
 | **4** | Hybrid retrieval (RRF) + cross-encoder reranking | 4-config benchmark table with real numbers |
 | **5** | Automated folder sync, checksums, versioning, incremental embed | Drop/edit PDF → auto-indexed as v1 → v2 |
 | **6** | 60–80 question evaluation harness & failure log | Reproducible metrics report |
-| **7** | Minimal UI (Login, Chat, Docs, Sync, Eval) | Clean demoable web app |
-| **8** | Auth, RBAC, retrieval-time permissions & security tests | Cross-dept & prompt-injection tests pass |
+| **7** | Minimal UI (Login, Chat, Docs, Sync, Eval) & Auth/RBAC security | Cross-dept & prompt-injection tests pass |
+| **8** | Packaging, Docker Compose & documentation | One command runs the full stack |
 
 > **v2 (after v1 is solid):** Google Drive & GitHub sync, incident intelligence, observability stack, tenant isolation, GraphRAG.
 
