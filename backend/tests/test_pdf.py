@@ -1,6 +1,6 @@
 from pathlib import Path
 
-import fitz
+import pymupdf
 import pytest
 
 from app.ingestion.parsers.pdf import PDFParseError, extract_pdf_pages
@@ -8,7 +8,7 @@ from app.ingestion.parsers.pdf import PDFParseError, extract_pdf_pages
 
 def test_normal_pdf_extracts_pages(tmp_path: Path) -> None:
     pdf_path = tmp_path / "sample.pdf"
-    doc = fitz.open()
+    doc = pymupdf.open()
     page1 = doc.new_page()
     page1.insert_text((72, 72), "Page one content")
     page2 = doc.new_page()
@@ -27,7 +27,7 @@ def test_normal_pdf_extracts_pages(tmp_path: Path) -> None:
 
 def test_empty_no_text_pdf_raises(tmp_path: Path) -> None:
     pdf_path = tmp_path / "blank.pdf"
-    doc = fitz.open()
+    doc = pymupdf.open()
     doc.new_page()
     doc.save(pdf_path)
     doc.close()
@@ -38,12 +38,12 @@ def test_empty_no_text_pdf_raises(tmp_path: Path) -> None:
 
 def test_encrypted_pdf_raises(tmp_path: Path) -> None:
     pdf_path = tmp_path / "encrypted.pdf"
-    doc = fitz.open()
+    doc = pymupdf.open()
     page = doc.new_page()
     page.insert_text((72, 72), "Secret content")
     doc.save(
         pdf_path,
-        encryption=fitz.PDF_ENCRYPT_AES_256,
+        encryption=pymupdf.PDF_ENCRYPT_AES_256,
         owner_pw="owner123",
         user_pw="user123",
     )

@@ -88,8 +88,8 @@ flowchart LR
 | **Git** | `2.52.0.windows.1` |
 | **Python** | `3.14.3` |
 | **Node.js** | `v26.15.1` |
-| **Docker** | Pending PATH / Desktop check |
-| **Ollama** | Downloading (`qwen2.5:3b`) |
+| **Docker** | Ready (`pgvector/pgvector:pg16` running, `vector 1.0.0` persisted) |
+| **Ollama** | Installed (`qwen2.5:3b`) |
 
 ---
 
