@@ -15,7 +15,7 @@ class TextChunk:
 
 
 def _estimate_tokens(text: str) -> int:
-    """Fast approximate token count (~1.3 tokens per word) used when no tokenizer is passed."""
+    """Fast word-count proxy used when no tokenizer is passed (~1 word ≈ 1.3 tokens)."""
     return len(text.split())
 
 
