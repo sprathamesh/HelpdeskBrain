@@ -1,0 +1,1 @@
+{"id": "q001", "question": "Replace with a real question from your first indexed document", "expected_document": "example.pdf", "expected_page": 1, "expected_section": null, "answerable": true}
