@@ -24,12 +24,13 @@ def vector_search(
     department_id: uuid.UUID,
     top_k: int = 5,
 ) -> list[SearchResult]:
-    """Run exact pgvector cosine search (<=>) scoped by permission and active version.
+    """Exact pgvector cosine search (<=>), scoped by permission and active version.
 
-    Security invariant: department permission filtering and active-version filtering
-    execute INSIDE the SQL query so unauthorized chunks never leave PostgreSQL.
+    Over-fetches chunks, then keeps only the best chunk per document so the
+    result list holds top_k DISTINCT documents, not top_k chunks of one file.
     """
     distance = Chunk.embedding.cosine_distance(query_embedding).label("distance")
+    candidate_k = top_k * 8
 
     stmt = (
         select(
@@ -49,19 +50,29 @@ def vector_search(
             DocumentPermission.department_id == department_id,
         )
         .order_by(distance.asc())
-        .limit(top_k)
+        .limit(candidate_k)
     )
 
     rows = db.execute(stmt).all()
-    return [
-        SearchResult(
-            chunk_id=row.id,
-            document_id=row.document_id,
-            filename=row.filename,
-            page_number=row.page_number,
-            section=row.section,
-            content=row.content,
-            score=round(1.0 - float(row.distance), 4),
+
+    results: list[SearchResult] = []
+    seen: set[uuid.UUID] = set()
+    for row in rows:
+        if row.document_id in seen:
+            continue
+        seen.add(row.document_id)
+        results.append(
+            SearchResult(
+                chunk_id=row.id,
+                document_id=row.document_id,
+                filename=row.filename,
+                page_number=row.page_number,
+                section=row.section,
+                content=row.content,
+                score=round(1.0 - float(row.distance), 4),
+            )
         )
-        for row in rows
-    ]
+        if len(results) == top_k:
+            break
+
+    return results
