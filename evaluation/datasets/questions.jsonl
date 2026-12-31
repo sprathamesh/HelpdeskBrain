@@ -1,1 +1,25 @@
-{"id": "q001", "question": "Replace with a real question from your first indexed document", "expected_document": "example.pdf", "expected_page": 1, "expected_section": null, "answerable": true}
+{"id": "q001", "question": "How do you troubleshoot basic DNS resolution problems?", "expected_document": "basic-troubleshooting-dns-resolution-problems.md", "expected_page": null, "answerable": true}
+{"id": "q002", "question": "What causes HTTP 504 Gateway Timeout errors and how do you troubleshoot them?", "expected_document": "troubleshoot-http-504-gateway-timeout.md", "expected_page": null, "answerable": true}
+{"id": "q003", "question": "How do I fix a VPN tunnel that cannot connect?", "expected_document": "troubleshoot-vpn-tunnel-cannot-connect.md", "expected_page": null, "answerable": true}
+{"id": "q004", "question": "What steps help troubleshoot SMB connectivity issues for file shares?", "expected_document": "files-troubleshoot-smb-connectivity.md", "expected_page": null, "answerable": true}
+{"id": "q005", "question": "Why does mounting an Azure file share fail and how can it be resolved?", "expected_document": "fail-to-mount-azure-file-share.md", "expected_page": null, "answerable": true}
+{"id": "q006", "question": "How do you troubleshoot Application Gateway backend health issues?", "expected_document": "application-gateway-backend-health-troubleshooting.md", "expected_page": null, "answerable": true}
+{"id": "q007", "question": "What should I check for a private DNS zone override returning NXDOMAIN?", "expected_document": "troubleshoot-private-dns-zone-override-nxdomain.md", "expected_page": null, "answerable": true}
+{"id": "q008", "question": "How do you troubleshoot a private endpoint stuck in pending approval?", "expected_document": "troubleshoot-private-endpoint-pending-approval.md", "expected_page": null, "answerable": true}
+{"id": "q009", "question": "What causes non-delivery reports (NDRs) in Exchange Online?", "expected_document": "non-delivery-reports-in-exchange-online.md", "expected_page": null, "answerable": true}
+{"id": "q010", "question": "How do you fix a network-related or instance-specific error when establishing a connection?", "expected_document": "network-related-or-instance-specific-error-occurred-while-establishing-connection.md", "expected_page": null, "answerable": true}
+{"id": "q011", "question": "How do you troubleshoot connection failures caused by blocked ports?", "expected_document": "troubleshoot-connection-blocked-ports.md", "expected_page": null, "answerable": true}
+{"id": "q012", "question": "What is the recommended WSUS maintenance guide to keep updates healthy?", "expected_document": "wsus-maintenance-guide.md", "expected_page": null, "answerable": true}
+{"id": "q013", "question": "How do you resolve Userenv errors logged in Windows events?", "expected_document": "userenv-errors-occur-events-are-logged.md", "expected_page": null, "answerable": true}
+{"id": "q014", "question": "How do you troubleshoot gray agent states in monitoring?", "expected_document": "troubleshoot-gray-agent-states.md", "expected_page": null, "answerable": true}
+{"id": "q015", "question": "How do you troubleshoot .NET issues in Visual Studio?", "expected_document": "troubleshoot-dotnet-visual-studio.md", "expected_page": null, "answerable": true}
+{"id": "q016", "question": "What are the best practices for writing Dockerfiles and building images?", "expected_document": "best-practices.md", "expected_page": null, "answerable": true}
+{"id": "q017", "question": "How do you configure the Docker JSON file logging driver?", "expected_document": "configure-json-file.md", "expected_page": null, "answerable": true}
+{"id": "q018", "question": "How does the device-mapper storage driver work in Docker?", "expected_document": "device-mapper-driver.md", "expected_page": null, "answerable": true}
+{"id": "q019", "question": "How are secrets managed securely in Docker?", "expected_document": "secrets.md", "expected_page": null, "answerable": true}
+{"id": "q020", "question": "What settings can be configured in Docker Desktop?", "expected_document": "settings.md", "expected_page": null, "answerable": true}
+{"id": "q021", "question": "What are admission controllers in Kubernetes and how do they work?", "expected_document": "admission-controllers.md", "expected_page": null, "answerable": true}
+{"id": "q022", "question": "How does Kubernetes RBAC control access to cluster resources?", "expected_document": "rbac.md", "expected_page": null, "answerable": true}
+{"id": "q023", "question": "How do PersistentVolumes work in Kubernetes?", "expected_document": "persistent-volumes.md", "expected_page": null, "answerable": true}
+{"id": "q024", "question": "How does PriorityClass affect pod scheduling in Kubernetes?", "expected_document": "priority-class-v1.md", "expected_page": null, "answerable": true}
+{"id": "q025", "question": "What is declarative object configuration in Kubernetes?", "expected_document": "declarative-config.md", "expected_page": null, "answerable": true}
