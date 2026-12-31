@@ -93,6 +93,18 @@ flowchart LR
 
 ---
 
+## Baseline Retrieval Benchmark (Phase 2 — Measured)
+
+Evaluated on **40 real technical documents (1,732 chunks)** indexed in PostgreSQL + `pgvector` with `BAAI/bge-small-en-v1.5` (384-d) and retrieval-time department ACL filtering, across **25 realistic end-user helpdesk questions** (`evaluation/datasets/questions.jsonl`):
+
+| Configuration | Hits @5 | Recall@5 | MRR@5 |
+| :--- | :---: | :---: | :---: |
+| **Vector-only (`<=>` exact cosine)** | **23 / 25** | **0.9200 (92.0%)** | **0.7913** |
+
+*Misses to beat in Phase 4 (hybrid + reranking): `q023` (`persistent-volumes.md`) and `q024` (`priority-class-v1.md`), plus lower-rank hits (`q010 @5`, `q011 @3`, `q025 @4`).*
+
+---
+
 ## Quick Start (Phase 0)
 
 ```powershell
